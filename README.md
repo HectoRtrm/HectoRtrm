@@ -12,7 +12,7 @@ Takımı api-football'dan çekip sahaya son maçın ilk 11'iyle dizer. API sağ 
 Kendi film arşivimi izlemek için yaptım, o yüzden repo özel. Dosya adından filmi bulup TMDB'den afişini, özetini ve oyuncularını çeker. Profil sistemi var, kaldığın yerden devam eder. Karar veremediğimde bastığım "ne izlesem" butonu CS kasası gibi döner.<br>
 `C#` `Windows Forms` `WebView2`
 
-### 💬 [https://github.com/HectoRtrm/Chat-Overlay)
+### 💬Chat overlay [https://github.com/HectoRtrm/Chat-Overlay)
 Yayın yaparken oyunun üstünde şeffaf chat gösterir, tıklamalar oyuna geçer. Bunu C# ile değil Electron ile yaptım.<br>
 `JavaScript` `Electron`
 
