@@ -1,4 +1,4 @@
-<h1 align="center">Merhaba, ben Mert 👋</h1>
+<h1 align="center">Merhaba, ben Mert 22 yaşındayım 👋</h1>
 
 <p align="center">
   İstanbul'da yazılım öğreniyorum.<br>
