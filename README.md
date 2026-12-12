@@ -1,4 +1,4 @@
- <h1 align="center">Merhaba, ben Mert 👋</h1>
+<h1 align="center">Merhaba, ben Mert 👋</h1>
 
 <p align="center">
   İstanbul'da yazılım öğreniyorum.<br>
@@ -31,6 +31,6 @@
 ## 📊 GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=HectoRtrm&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub istatistikleri">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HectoRtrm&layout=compact&theme=tokyonight&hide_border=true" alt="En çok kullanılan diller">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=HectoRtrm&show_icons=true&theme=tokyonight&hide_border=true&locale=tr" alt="GitHub istatistikleri">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HectoRtrm&layout=compact&theme=tokyonight&hide_border=true&locale=tr" alt="En çok kullanılan diller">
 </p>
